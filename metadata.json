@@ -1,0 +1,6 @@
+{
+  "name": "The Keralaa Cafe",
+  "description": "Authentic Kerala dishes and South Indian specialties at The Keralaa Cafe in Korba, Chhattisgarh. Browse our delicious menu, check out customer reviews, plan your visit, and simulate orders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
